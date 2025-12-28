@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CSS variables used for theme */
+:root {
+  --primary: #2563eb;
+  --secondary: #9333ea;
+}
